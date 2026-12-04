@@ -36,7 +36,7 @@ class Teacher extends Person{
 		super(name,age);
 	}
 
-	study(){
+	teach(){
 		console.log(`${this.name} is teaching`);
 	}
 }
