@@ -23,21 +23,21 @@ class Person{
 
 class Student extends Person{
 	constructor(name,age){
-		Person.super();
+		super(name,age);
 	}
 
 	study(){
-		console.log(`${name} is studying`);
+		console.log(`${this.name} is studying`);
 	}
 }
 
 class Teacher extends Person{
 	constructor(name,age){
-		Person.super();
+		super(name,age);
 	}
 
 	study(){
-		console.log(`${name} is teaching`);
+		console.log(`${this.name} is teaching`);
 	}
 }
 
